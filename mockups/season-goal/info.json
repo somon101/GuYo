@@ -1,0 +1,19 @@
+{
+  "title": "Цель сезона: варианты",
+  "about": "Перенесено из артефакта в чате. Кнопки и переключатели работают как в артефакте.",
+  "status": "run",
+  "devices": [
+    "pc",
+    "tablet",
+    "phone"
+  ],
+  "date": "2026-11-17",
+  "chat": "https://claude.ai/artifact/Ni7s3P4gyqvbLf49ZtUMef",
+  "note": "",
+  "versions": [
+    {
+      "name": "Перенесено из артефакта",
+      "file": "index.html"
+    }
+  ]
+}

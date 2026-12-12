@@ -1,0 +1,19 @@
+{
+  "title": "Уроки с дуэлью",
+  "about": "Перенесено из артефакта в чате. Кнопки и переключатели работают как в артефакте.",
+  "status": "run",
+  "devices": [
+    "pc",
+    "tablet",
+    "phone"
+  ],
+  "date": "2026-11-15",
+  "chat": "https://claude.ai/artifact/BsQzLT6mqY26Q4saXvm8RC",
+  "note": "",
+  "versions": [
+    {
+      "name": "Перенесено из артефакта",
+      "file": "index.html"
+    }
+  ]
+}

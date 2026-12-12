@@ -1,0 +1,19 @@
+{
+  "title": "Конструктор аватара",
+  "about": "Перенесено из артефакта в чате. Кнопки и переключатели работают как в артефакте.",
+  "status": "run",
+  "devices": [
+    "pc",
+    "tablet",
+    "phone"
+  ],
+  "date": "2026-11-16",
+  "chat": "https://claude.ai/artifact/Px4wC3k8r6fu5LZsNCMokp",
+  "note": "",
+  "versions": [
+    {
+      "name": "Перенесено из артефакта",
+      "file": "index.html"
+    }
+  ]
+}

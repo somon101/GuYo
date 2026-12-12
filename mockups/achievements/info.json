@@ -1,0 +1,19 @@
+{
+  "title": "Экран Достижения",
+  "about": "Перенесено из артефакта в чате. Кнопки и переключатели работают как в артефакте.",
+  "status": "run",
+  "devices": [
+    "pc",
+    "tablet",
+    "phone"
+  ],
+  "date": "2026-11-15",
+  "chat": "https://claude.ai/artifact/5C16Um7CiPvVNPhoPZ9b7C",
+  "note": "",
+  "versions": [
+    {
+      "name": "Перенесено из артефакта",
+      "file": "index.html"
+    }
+  ]
+}

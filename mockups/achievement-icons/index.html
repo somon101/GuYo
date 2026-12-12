@@ -1,0 +1,180 @@
+<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
+<title>Иконки достижений GuYo</title>
+<style>
+  /* Layout: a stack of category cards; each card a header + a wrapping row of
+     tiered medallions. Brand navy + per-category accent, metal ring = tier. */
+  :root{
+    --bg:#F5F6FC; --surface:#FFFFFF; --surface-2:#F1F3FB;
+    --fg:#101B63; --muted:#6B74A0; --border:#E7EAF5; --brand:#5862DD;
+    --font-display:'Sora',system-ui,sans-serif;
+    --font-body:'Manrope',system-ui,sans-serif;
+  }
+  @media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
+    --bg:#0D0F1C; --surface:#191C2C; --surface-2:#20243A;
+    --fg:#E9EBFA; --muted:#9AA3CC; --border:#2A2E48; --brand:#7C84F0; color-scheme:dark;
+  }}
+  :root[data-theme="dark"]{
+    --bg:#0D0F1C; --surface:#191C2C; --surface-2:#20243A;
+    --fg:#E9EBFA; --muted:#9AA3CC; --border:#2A2E48; --brand:#7C84F0; color-scheme:dark;
+  }
+  *{box-sizing:border-box}
+  body{background:var(--bg);color:var(--fg);font-family:var(--font-body);line-height:1.5;
+    -webkit-font-smoothing:antialiased}
+  .wrap{max-width:860px;margin:0 auto;padding-block:28px 56px;padding-inline:16px}
+  header.top{display:flex;align-items:flex-start;justify-content:space-between;gap:16px;flex-wrap:wrap;margin-bottom:8px}
+  h1{font-family:var(--font-display);font-weight:800;font-size:clamp(24px,5vw,34px);
+    letter-spacing:-.02em;margin:0;text-wrap:balance}
+  .lede{color:var(--muted);font-size:15px;max-width:60ch;margin:6px 0 0}
+  .toggle{flex:none;border:1px solid var(--border);background:var(--surface);color:var(--fg);
+    font:inherit;font-size:13px;font-weight:600;padding:8px 14px;border-radius:999px;cursor:pointer}
+  .toggle:hover{border-color:var(--brand)}
+
+  .legend{display:flex;flex-wrap:wrap;gap:10px 18px;align-items:center;margin:20px 0 28px;
+    padding:14px 16px;background:var(--surface);border:1px solid var(--border);border-radius:16px}
+  .legend b{font-family:var(--font-display);font-size:12.5px;letter-spacing:.04em;text-transform:uppercase;color:var(--muted);font-weight:700}
+  .metal{display:inline-flex;align-items:center;gap:7px;font-size:13px;font-weight:600}
+  .metal .swatch{width:16px;height:16px;border-radius:50%;border:3px solid var(--m);background:var(--surface-2)}
+
+  .card{background:var(--surface);border:1px solid var(--border);border-radius:20px;
+    padding:18px 18px 22px;margin-bottom:18px}
+  .card-head{display:flex;align-items:center;gap:12px;margin-bottom:16px}
+  .card-head .mini{width:40px;height:40px;flex:none}
+  .card-head h2{font-family:var(--font-display);font-size:18px;font-weight:700;margin:0;letter-spacing:-.01em}
+  .card-head p{margin:1px 0 0;font-size:13px;color:var(--muted)}
+
+  .row{display:grid;grid-template-columns:repeat(auto-fill,minmax(96px,1fr));gap:14px 10px}
+  .badge{display:flex;flex-direction:column;align-items:center;text-align:center;gap:7px}
+  .badge .medal{width:76px;height:76px;position:relative}
+  .badge .thr{position:absolute;right:-2px;bottom:-2px;background:var(--surface);border:1.5px solid var(--border);
+    color:var(--fg);font-size:11px;font-weight:800;font-variant-numeric:tabular-nums;
+    padding:2px 6px;border-radius:999px;box-shadow:0 1px 4px rgba(16,27,99,.12)}
+  .badge .name{font-size:11.5px;font-weight:700;line-height:1.25;color:var(--fg)}
+  .badge .sub{font-size:10.5px;color:var(--muted);font-variant-numeric:tabular-nums}
+
+  .foot{margin-top:30px;padding:18px 18px;background:var(--surface-2);border:1px solid var(--border);
+    border-radius:16px;font-size:14px;color:var(--fg)}
+  .foot h3{font-family:var(--font-display);margin:0 0 8px;font-size:15px}
+  .foot ul{margin:0;padding-left:18px}
+  .foot li{margin:4px 0;color:var(--muted)}
+  .foot li b{color:var(--fg);font-weight:700}
+</style>
+
+<div class="wrap">
+  <header class="top">
+    <div>
+      <h1>Иконки достижений</h1>
+      <p class="lede">Предложение стиля: линейный символ на цветном медальоне. Цвет — это категория,
+        металл кольца — уровень (чем выше порог, тем дороже металл). Всего 33 иконки в 7 цепочках.</p>
+    </div>
+    <button class="toggle" id="themeBtn" type="button">Тёмная тема</button>
+  </header>
+
+  <div class="legend">
+    <b>Уровни</b>
+    <span class="metal" style="--m:#CD7F32"><span class="swatch"></span>Бронза</span>
+    <span class="metal" style="--m:#AEB7C7"><span class="swatch"></span>Серебро</span>
+    <span class="metal" style="--m:#FFC93C"><span class="swatch"></span>Золото</span>
+    <span class="metal" style="--m:#8FC2F0"><span class="swatch"></span>Платина</span>
+    <span class="metal" style="--m:#38E1F0"><span class="swatch"></span>Алмаз</span>
+    <span class="metal" style="--m:#F59E0B"><span class="swatch"></span>Легенда</span>
+  </div>
+
+  <div id="cards"></div>
+
+  <div class="foot">
+    <h3>Что дальше</h3>
+    <ul>
+      <li>Это один цельный стиль. Можем сделать и другие: <b>плоские глифы</b> без кольца,
+        <b>объёмные 3D-медали</b> или <b>рисованные</b> под каждый рубеж — скажите, что ближе.</li>
+      <li>Цвета категорий и пороги берутся из каталога в коде — их легко поменять.</li>
+      <li>Когда стиль утвердите, я сгенерирую готовые <b>PNG</b> для каждой из 33 иконок,
+        и вы загрузите их в админке (или подготовлю скрипт авто-загрузки).</li>
+    </ul>
+  </div>
+</div>
+
+<script>
+  const METALS = ["#CD7F32","#AEB7C7","#FFC93C","#8FC2F0","#38E1F0","#F59E0B"];
+
+  // Feather/Lucide-style line icons (24x24), drawn white on the medallion.
+  const ICONS = {
+    message:'<path d="M21 11.5a8.4 8.4 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.4 8.4 0 0 1-3.8-.9L3 21l1.9-5.7a8.4 8.4 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.4 8.4 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8z"/>',
+    book:'<path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/>',
+    cap:'<path d="M12 3 2 8.5l10 5.5 10-5.5z"/><path d="M6 10.6V16c0 1.3 2.7 3 6 3s6-1.7 6-3v-5.4"/><path d="M22 8.5V15"/>',
+    flame:'<path d="M8.5 14.5A2.5 2.5 0 0 0 11 12c0-1.4-.5-2-1-3-1.1-2.1-.2-4 2-6 .5 2.5 2 4.9 4 6.5 2 1.6 3 3.5 3 5.5a7 7 0 1 1-14 0c0-1.2.4-2.3 1-3a2.5 2.5 0 0 0 2.5 2.5z"/>',
+    star:'<path d="M12 2.5l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.9 6.1 20.5l1.2-6.5L2.5 9.4l6.6-.9z"/>',
+    users:'<path d="M16 20v-1.5a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4V20"/><circle cx="9" cy="7" r="3.5"/><path d="M22 20v-1.5a4 4 0 0 0-3-3.8"/><path d="M15.5 3.7a4 4 0 0 1 0 7.6"/>',
+    compass:'<circle cx="12" cy="12" r="9.5"/><polygon points="16.2 7.8 13.6 13.6 7.8 16.2 10.4 10.4"/>'
+  };
+
+  // [condition_type]: {color, name, ru, icon, tiers:[[threshold,title],...]}
+  const CHAINS = [
+    {c:"#6366F1",name:"Фразы",ru:"Открытые фразы",icon:"message",tiers:[
+      [1,"Первая фраза"],[10,"Любитель фраз"],[50,"Знаток фраз"],[100,"Мастер фраз"],[250,"Коллекционер"]]},
+    {c:"#0EA5E9",name:"Слова",ru:"Изученные слова",icon:"book",tiers:[
+      [1,"Первое слово"],[25,"Запас растёт"],[100,"Сто слов"],[300,"Полиглот"],[500,"Ходячий словарь"],[1000,"Легенда словаря"]]},
+    {c:"#10B981",name:"Уроки",ru:"Пройденные уроки",icon:"cap",tiers:[
+      [1,"Первый урок"],[5,"Входишь во вкус"],[25,"Прилежный ученик"],[50,"Полсотни уроков"],[100,"Стобалльник"],[200,"Марафонец"]]},
+    {c:"#F97316",name:"Серия дней",ru:"Дни подряд",icon:"flame",tiers:[
+      [3,"Три дня подряд"],[7,"Неделя"],[14,"Две недели"],[30,"Месяц дисциплины"],[100,"Сто дней огня"],[365,"Целый год!"]]},
+    {c:"#EAB308",name:"Очки",ru:"Набрано очков",icon:"star",tiers:[
+      [50,"Первые очки"],[250,"Набираешь обороты"],[1000,"Тысячник"],[5000,"Очковый магнат"]]},
+    {c:"#EC4899",name:"Друзья",ru:"Добавлено друзей",icon:"users",tiers:[
+      [1,"Не один"],[5,"Компания"],[10,"Душа компании"]]},
+    {c:"#8B5CF6",name:"Квесты",ru:"Слова в квестах",icon:"compass",tiers:[
+      [1,"Первый квест"],[10,"Охотник"],[50,"Квестовый мастер"]]}
+  ];
+
+  function shade(hex,amt){ // mix toward black by amt (0..1)
+    const n=parseInt(hex.slice(1),16);
+    const r=Math.round((n>>16)*(1-amt)), g=Math.round((n>>8&255)*(1-amt)), b=Math.round((n&255)*(1-amt));
+    return `rgb(${r},${g},${b})`;
+  }
+  let uid=0;
+  function medal(color,metal,icon){
+    const id="g"+(uid++);
+    return `<svg class="medal-svg" viewBox="0 0 100 100" width="100%" height="100%" aria-hidden="true">
+      <defs><linearGradient id="${id}" x1="0" y1="0" x2="0" y2="1">
+        <stop offset="0" stop-color="${color}"/><stop offset="1" stop-color="${shade(color,.28)}"/>
+      </linearGradient></defs>
+      <circle cx="50" cy="50" r="46" fill="none" stroke="${metal}" stroke-width="4.5"/>
+      <circle cx="50" cy="50" r="40" fill="url(#${id})"/>
+      <g transform="translate(26,26) scale(2)" fill="none" stroke="#fff" stroke-width="2"
+         stroke-linecap="round" stroke-linejoin="round">${ICONS[icon]}</g>
+    </svg>`;
+  }
+  function miniMedal(color,icon){return medal(color,"#FFC93C",icon);}
+
+  const root=document.getElementById("cards");
+  for(const ch of CHAINS){
+    const card=document.createElement("div"); card.className="card";
+    const metalFor=(i)=> METALS[Math.min(i,METALS.length-1)];
+    card.innerHTML=`
+      <div class="card-head">
+        <div class="mini">${miniMedal(ch.c,ch.icon)}</div>
+        <div><h2>${ch.name}</h2><p>${ch.ru} · ${ch.tiers.length} уровней</p></div>
+      </div>
+      <div class="row">
+        ${ch.tiers.map(([thr,title],i)=>`
+          <div class="badge">
+            <div class="medal">${medal(ch.c,metalFor(i),ch.icon)}<span class="thr">${thr}</span></div>
+            <div class="name">${title}</div>
+            <div class="sub">порог ${thr}</div>
+          </div>`).join("")}
+      </div>`;
+    root.appendChild(card);
+  }
+
+  // Theme toggle (per-viewer convenience).
+  const btn=document.getElementById("themeBtn");
+  function apply(t){ if(t) document.documentElement.setAttribute("data-theme",t); else document.documentElement.removeAttribute("data-theme");
+    const dark = t? t==="dark" : matchMedia("(prefers-color-scheme:dark)").matches;
+    btn.textContent = dark ? "Светлая тема" : "Тёмная тема"; }
+  let cur=null; try{cur=localStorage.getItem("gy-theme")}catch(e){}
+  if(cur) apply(cur); else apply(null);
+  btn.addEventListener("click",()=>{ const dark=document.documentElement.getAttribute("data-theme")==="dark"
+      || (!document.documentElement.getAttribute("data-theme") && matchMedia("(prefers-color-scheme:dark)").matches);
+    cur = dark ? "light":"dark"; apply(cur); try{localStorage.setItem("gy-theme",cur)}catch(e){} });
+</script>
+
+</body></html>

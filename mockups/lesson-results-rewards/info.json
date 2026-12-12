@@ -1,0 +1,19 @@
+{
+  "title": "Итоги урока: награды",
+  "about": "Перенесено из артефакта в чате. Кнопки и переключатели работают как в артефакте.",
+  "status": "run",
+  "devices": [
+    "pc",
+    "tablet",
+    "phone"
+  ],
+  "date": "2026-11-15",
+  "chat": "https://claude.ai/artifact/7g9J1n6vgk6HUPm68vQpHA",
+  "note": "",
+  "versions": [
+    {
+      "name": "Перенесено из артефакта",
+      "file": "index.html"
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "title": "Иконки достижений GuYo",
+  "about": "Перенесено из артефакта в чате. Кнопки и переключатели работают как в артефакте.",
+  "status": "run",
+  "devices": [
+    "pc",
+    "tablet",
+    "phone"
+  ],
+  "date": "2026-10-11",
+  "chat": "https://claude.ai/artifact/XTW3Mqhd7Wir2tH7qLiWVT",
+  "note": "",
+  "versions": [
+    {
+      "name": "Перенесено из артефакта",
+      "file": "index.html"
+    }
+  ]
+}

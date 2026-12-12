@@ -1,0 +1,209 @@
+<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
+<title>Итоги урока: тропа</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<style>:root{--bg:#F4F5FB;--card:#fff;--card2:#EEF0FF;--ink:#101B63;--mut:#7180B0;--line:#E6E8F2;--accent:#5862DD;--onacc:#fff;--ok:#0A9C5D;--onok:#fff;--off:#E4E7F5;--track:#DCE0F5;--dim:rgba(16,27,99,.38)}
+:root[data-theme="dark"]{--bg:#0C0E16;--card:#1C1F2E;--card2:#262A46;--ink:#E9EBFA;--mut:#9AA3CC;--line:rgba(255,255,255,.08);--accent:#7C84F0;--onacc:#0C0E16;--ok:#2FCB86;--onok:#0C0E16;--off:#2C3150;--track:#2C3150;--dim:rgba(0,0,0,.6)}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){color-scheme:dark}}
+:root[data-theme="dark"]{color-scheme:dark}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.45 Inter,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;padding-block:24px 56px;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+.top{max-width:1180px;margin:0 auto 28px;display:flex;gap:16px;align-items:flex-end;justify-content:space-between;flex-wrap:wrap}
+h1{margin:0;font-size:26px;letter-spacing:-.6px;text-wrap:balance}.top p{margin:6px 0 0;color:var(--mut);max-width:60ch}
+.seg{display:flex;background:var(--card);border-radius:99px;padding:4px;box-shadow:inset 0 0 0 1px var(--line)}
+.seg button{border:0;background:none;color:var(--mut);font:inherit;font-weight:700;padding:8px 18px;border-radius:99px;cursor:pointer}
+.seg button.on{background:var(--accent);color:var(--onacc)}
+.var{max-width:1180px;margin:0 auto 44px}
+.var header{display:flex;gap:14px;align-items:center;margin-bottom:16px}
+.tag{width:44px;height:44px;border-radius:50%;background:var(--accent);color:var(--onacc);display:grid;place-items:center;font-weight:800;font-size:18px;flex:none}
+.var h2{margin:0;font-size:20px;letter-spacing:-.3px}.var p{margin:2px 0 0;color:var(--mut);max-width:62ch}
+.row{display:flex;flex-wrap:wrap;gap:24px}
+.ph{margin:0;width:340px;max-width:100%}
+.scr{position:relative;height:640px;border-radius:34px;overflow:hidden;background:var(--bg);box-shadow:inset 0 0 0 1px var(--line)}
+.ph figcaption{text-align:center;color:var(--mut);font-weight:600;margin-top:10px;font-size:13px}
+.bg{padding:18px 16px}.bgh{display:flex;gap:10px;align-items:center;margin-bottom:16px}.bga{width:42px;height:42px;border-radius:50%;background:var(--accent);opacity:.9}.bgl{height:12px;width:120px;border-radius:99px;background:var(--off)}
+.bgc{display:flex;flex-direction:column;gap:12px}.bgc i{display:block;height:150px;border-radius:26px;background:var(--card)}.bgc i.w{height:90px;border-radius:20px}.bgc i.b{height:110px}
+.scrim{position:absolute;inset:0;background:var(--dim)}
+.sheet{position:absolute;left:0;right:0;bottom:0;background:var(--bg);border-radius:28px 28px 0 0;padding:10px 16px 20px;display:flex;flex-direction:column;gap:12px}
+.grab{align-self:center;width:42px;height:4px;border-radius:99px;background:var(--off)}
+.sheet h3{margin:4px 0 0;font-size:20px;letter-spacing:-.4px;font-weight:800}
+.sub{margin:-6px 0 0;color:var(--mut);font-size:13px}
+.stack{display:flex;flex-direction:column;gap:8px}
+.chips{display:flex;gap:6px}.chip{position:relative;border-radius:12px;background:var(--card2);display:grid;place-items:center}.chip b{position:absolute;right:-4px;bottom:-4px;min-width:18px;height:18px;border-radius:9px;background:var(--accent);color:var(--onacc);font-size:10px;display:grid;place-items:center;padding:0 4px}
+.dim{opacity:.45}
+.btn{display:flex;align-items:center;justify-content:center;height:50px;border-radius:99px;background:var(--accent);color:var(--onacc);font-weight:700;font-size:15px}
+.btn.ok{background:var(--ok);color:var(--onok)}.btn.sm{height:36px;padding:0 16px;font-size:13px}
+.note{margin:0;text-align:center;color:var(--mut);font-size:12px}
+.rowA{display:flex;align-items:center;gap:12px;background:var(--card);border-radius:20px;padding:10px 14px;border:2px solid transparent}
+.rowA.sel{border-color:var(--accent);background:var(--card2)}
+.n{display:flex;align-items:baseline;gap:4px;width:64px}.n b{font-size:26px;letter-spacing:-.8px;font-weight:800}.n small{color:var(--mut);font-size:12px}
+.sp{flex:1}.rad{width:24px;height:24px;border-radius:50%;border:2px solid var(--track);display:grid;place-items:center;color:var(--onacc)}.rad.on{background:var(--accent);border-color:var(--accent)}.rad.done{background:var(--ok);border-color:var(--ok);color:var(--onok)}
+.tilesB{display:flex;gap:8px}.tileB{flex:1;border-radius:20px;background:var(--card);padding:14px 0 12px;text-align:center}.tileB b{display:block;font-size:34px;letter-spacing:-1.2px;font-weight:800;line-height:1.1}.tileB small{color:var(--mut);font-size:12px}
+.tileB.sel{background:var(--accent);color:var(--onacc)}.tileB.sel small{color:inherit;opacity:.8}
+.cardB,.cardC{background:var(--card);border-radius:26px;padding:16px;display:flex;flex-direction:column;gap:8px}
+.ct{font-weight:800;font-size:17px;letter-spacing:-.3px}.cs{color:var(--mut);font-size:13px;margin-top:-6px}.rw{margin-top:4px;padding-top:4px}
+.segC{display:flex;background:var(--card);border-radius:99px;padding:4px}.sg{flex:1;height:44px;border-radius:99px;display:grid;place-items:center;font-weight:800;font-size:17px;color:var(--mut)}.sg.on{background:var(--accent);color:var(--onacc)}
+.segC.off{opacity:.55}
+.cardC{align-items:center;text-align:center;padding:22px 16px 18px}.bigC{font-size:64px;line-height:1;font-weight:800;letter-spacing:-2.5px}.bigC.ok{width:68px;height:68px;border-radius:50%;background:var(--ok);color:var(--onok);display:grid;place-items:center}.lbl{color:var(--mut);font-weight:600}
+body{padding-top:20px}
+.wrap{max-width:900px;margin:0 auto;display:flex;flex-direction:column;align-items:center;gap:16px}
+.ctl{display:flex;gap:14px;flex-wrap:wrap;justify-content:center;align-items:flex-end}
+.grp{display:flex;flex-direction:column;gap:5px}.lb{font-size:11.5px;font-weight:700;color:var(--mut);letter-spacing:.4px;text-transform:uppercase}
+.sg2{display:flex;background:var(--card);border-radius:99px;padding:3px;box-shadow:inset 0 0 0 1px var(--line)}.sg2 button{border:0;background:none;color:var(--mut);font:inherit;font-weight:700;font-size:13px;padding:7px 12px;border-radius:99px;cursor:pointer}.sg2 button.on{background:var(--accent);color:var(--onacc)}
+.replay{border:0;background:var(--card2);color:var(--ink);font:inherit;font-weight:700;font-size:13px;padding:10px 16px;border-radius:99px;cursor:pointer}
+.phone{width:340px;max-width:100%;height:700px;border-radius:30px;background:var(--bg);box-shadow:inset 0 0 0 1px var(--line);overflow:hidden;position:relative}
+.screen{position:absolute;inset:0;display:flex;flex-direction:column;padding:0 22px}
+.hint{color:var(--mut);font-size:13px;text-align:center;max-width:46ch;margin:0}
+.top{height:56px;flex:none;display:flex;align-items:center;padding-top:26px}.x{font-size:22px;color:var(--mut);cursor:pointer;width:32px}
+.mid{flex:1;display:flex;flex-direction:column}
+.hh{font-size:30px;font-weight:800;letter-spacing:-.8px;text-align:center;margin-top:24px;opacity:0;transform:translateY(8px);transition:.4s}.hs{text-align:center;color:var(--mut);font-size:15px;margin-top:6px;opacity:0;transition:.4s .1s}
+.show{opacity:1!important;transform:none!important}
+.path{display:flex;align-items:flex-start;justify-content:space-between;position:relative;margin:38px 0 8px}.path:before{content:"";position:absolute;left:18px;right:18px;top:17px;height:4px;background:var(--track);border-radius:4px}
+.fillbar{position:absolute;left:18px;top:17px;height:4px;background:var(--ok);border-radius:4px;width:0;transition:width .42s ease-out}
+.nd{position:relative;display:flex;flex-direction:column;align-items:center;gap:8px;width:48px;z-index:1}
+.nd i{width:36px;height:36px;border-radius:50%;display:grid;place-items:center;font-style:normal;font-weight:800;font-size:15px;background:var(--bg);box-shadow:0 0 0 5px var(--bg),inset 0 0 0 3px var(--track);color:transparent;transition:background .25s,box-shadow .25s,color .25s;position:relative}
+.nd small{font-size:11.5px;color:var(--mut);font-weight:600;max-width:52px;text-align:center;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;transition:color .3s}
+.nd.ok i{background:var(--ok);box-shadow:0 0 0 5px var(--bg);color:#06281A;animation:pop .5s cubic-bezier(.3,1.6,.5,1)}
+.nd.ok small{color:var(--ink)}
+.nd.ok i:after{content:"";position:absolute;inset:-2px;border-radius:50%;border:3px solid var(--ok);animation:rip .7s ease-out forwards}
+.nd.no i{box-shadow:0 0 0 5px var(--bg),inset 0 0 0 3px #F59E0B;animation:shake .5s}
+.nd.no small{color:#F59E0B}
+.nd svg{width:20px;height:20px}
+@keyframes pop{0%{transform:scale(.4)}60%{transform:scale(1.28)}100%{transform:scale(1)}}
+@keyframes rip{0%{transform:scale(1);opacity:.9}100%{transform:scale(2.1);opacity:0}}
+@keyframes shake{0%,100%{transform:translateX(0)}20%{transform:translateX(-4px)}40%{transform:translateX(4px)}60%{transform:translateX(-3px)}80%{transform:translateX(2px)}}
+.line1{display:flex;justify-content:center;gap:22px;margin-top:30px;color:var(--mut);font-size:14px;opacity:0;transform:translateY(8px);transition:.4s}.line1 b{color:var(--ink);font-size:20px;display:block;text-align:center;font-variant-numeric:tabular-nums}.line1 span{text-align:center}
+.dock{flex:none;padding:10px 0 22px;display:flex;flex-direction:column;gap:10px;transform:translateY(30px);opacity:0;transition:.45s}
+.btn{height:54px;border-radius:16px;display:grid;place-items:center;font-weight:800;font-size:15.5px;letter-spacing:.3px;text-transform:uppercase;cursor:pointer;user-select:none;transition:transform .08s,box-shadow .08s}
+.btn.p{background:var(--ok);color:#06281A;box-shadow:0 4px 0 #1A9F68}.btn.a{background:#F59E0B;color:#2D1B00;box-shadow:0 4px 0 #B87408}.btn.t{background:none;color:var(--accent);height:40px}
+.btn.p:active,.btn.a:active{transform:translateY(4px);box-shadow:0 0 0 transparent}
+.title2{font-size:26px;font-weight:800;letter-spacing:-.6px;text-align:center;margin-top:30px}
+.bar2{height:10px;border-radius:99px;background:var(--track);overflow:hidden;margin:0 0 6px}.bar2 i{display:block;height:100%;width:0;background:var(--ok);border-radius:99px;transition:width .9s linear}
+.wcard{margin:40px 0 0;background:var(--card);border-radius:20px;box-shadow:inset 0 0 0 1px var(--line);padding:34px 20px;text-align:center}.wcard b{font-size:30px;letter-spacing:-.5px;display:block}.wcard small{color:var(--mut);font-size:16px}
+.lst{display:flex;flex-direction:column;gap:10px;margin-top:20px}.lc{background:var(--card);border-radius:18px;padding:14px;display:flex;align-items:center;gap:12px;box-shadow:inset 0 0 0 1px var(--line)}.lc .n{width:40px;height:40px;border-radius:50%;display:grid;place-items:center;font-weight:800}.lc b{display:block}.lc small{color:var(--mut)}
+.n.g{background:rgba(47,203,134,.18);color:var(--ok)}.n.o{background:rgba(245,158,11,.18);color:#F59E0B}.n.i{background:var(--card2);color:var(--accent)}
+.bigdot{width:96px;height:96px;border-radius:50%;background:var(--ok);margin:60px auto 0;display:grid;place-items:center;font-weight:800;font-size:40px;color:#06281A;animation:pop .6s cubic-bezier(.3,1.6,.5,1)}
+</style>
+<div class="wrap">
+  <div class="ctl">
+    <div class="grp"><span class="lb">Результат</span><div class="sg2" id="gMode"><button data-v="pass" class="on">Пройден</button><button data-v="fail">Не хватило</button></div></div>
+    <div class="grp"><span class="lb">Значок</span><div class="sg2" id="gMark"><button data-v="letter" class="on">Буква</button><button data-v="star">Звезда</button><button data-v="dot">Точка</button></div></div>
+    <div class="grp"><span class="lb">Звук</span><div class="sg2" id="gSnd"><button data-v="1" class="on">Вкл</button><button data-v="0">Выкл</button></div></div>
+    <div class="grp"><span class="lb">Тема</span><div class="sg2" id="th"><button data-t="light">Светлая</button><button data-t="dark" class="on">Тёмная</button></div></div>
+    <button class="replay" id="replay">Показать снова</button>
+  </div>
+  <div class="phone"><div class="screen" id="screen"></div></div>
+  <p class="hint">Нажимайте кнопки прямо в телефоне: «Продолжить», «Повторить 2 слова», «Позже». Звук включится после первого нажатия.</p>
+</div>
+
+<script>(function(){
+const WORDS=[["apple","яблоко"],["river","река"],["window","окно"],["bridge","мост"],["garden","сад"],["silver","серебро"]];
+const S={mode:'pass',marker:'letter',sound:true,fromRepeat:false};
+const scr=document.getElementById('screen');
+let timers=[];const later=(f,ms)=>timers.push(setTimeout(f,ms));
+const clear=()=>{timers.forEach(clearTimeout);timers=[]};
+/* sound: soft bell, pitch rises with each word */
+let ctx=null;
+function ac(){if(!ctx){try{ctx=new (window.AudioContext||window.webkitAudioContext)()}catch(e){}}if(ctx&&ctx.state==='suspended')ctx.resume();return ctx}
+function tone(freq,dur=0.45,type='sine',vol=0.22,delay=0){
+  if(!S.sound)return;const c=ac();if(!c)return;const t=c.currentTime+delay;
+  const o=c.createOscillator(),g=c.createGain();o.type=type;o.frequency.value=freq;
+  g.gain.setValueAtTime(0,t);g.gain.linearRampToValueAtTime(vol,t+0.01);g.gain.exponentialRampToValueAtTime(0.0001,t+dur);
+  o.connect(g).connect(c.destination);o.start(t);o.stop(t+dur+0.05);
+  const o2=c.createOscillator(),g2=c.createGain();o2.type='sine';o2.frequency.value=freq*2.01;
+  g2.gain.setValueAtTime(0,t);g2.gain.linearRampToValueAtTime(vol*0.35,t+0.01);g2.gain.exponentialRampToValueAtTime(0.0001,t+dur*0.6);
+  o2.connect(g2).connect(c.destination);o2.start(t);o2.stop(t+dur);
+}
+const SCALE=[659.25,739.99,830.61,987.77,1108.73,1318.51]; // pentatonic-ish, rising
+const ding=i=>tone(SCALE[Math.min(i,5)],0.55);
+const tock=()=>tone(220,0.18,'triangle',0.16);
+const click=()=>tone(440,0.08,'triangle',0.1);
+const chord=()=>{tone(783.99,0.9,'sine',0.14);tone(987.77,0.9,'sine',0.12,0.0);tone(1318.51,1.0,'sine',0.12,0.0)};
+/* markers */
+const STAR='<svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.5l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.3 6.1 20.5l1.2-6.5L2.5 9.4l6.6-.9z"/></svg>';
+function mark(w){return S.marker==='letter'?w[0].toUpperCase():S.marker==='star'?STAR:''}
+function h(html){const d=document.createElement('div');d.innerHTML=html.trim();return d.firstChild}
+function fmt(n){return n}
+function countTo(el,to,ms,pre='',suf=''){const t0=performance.now();(function f(t){const k=Math.min(1,(t-t0)/ms);el.textContent=pre+Math.round(to*k)+suf;if(k<1)requestAnimationFrame(f)})(t0)}
+function setScreen(node){scr.innerHTML='';scr.appendChild(node)}
+function results(){
+  clear();
+  const pass=S.mode==='pass';const learned=pass?6:4;
+  const startFrom=S.fromRepeat?4:0; // after a repeat the first four are already green
+  const stats=pass?{pts:48,acc:92,time:'2:14'}:{pts:21,acc:64,time:'3:02'};
+  const nodes=WORDS.map((w,i)=>`<div class="nd" data-i="${i}"><i></i><small>${w[0]}</small></div>`).join('');
+  const el=h(`<div style="display:flex;flex-direction:column;height:100%">
+    <div class="top"><span class="x" id="x">✕</span></div>
+    <div class="mid">
+      <div class="hh" id="hh">${pass?'Урок пройден':'Почти получилось'}</div>
+      <div class="hs" id="hs">${pass?'Слова закреплены':'Осталось закрепить garden и silver'}</div>
+      <div class="path"><div class="fillbar" id="fb"></div>${nodes}</div>
+      <div class="line1" id="ln"><span><b id="v1">+0</b>очков</span><span><b id="v2">0%</b>точность</span><span><b id="v3">${stats.time}</b>время</span></div>
+    </div>
+    <div class="dock" id="dock">${pass?'<div class="btn p" id="b1">Продолжить</div>':'<div class="btn a" id="b1">Повторить 2 слова</div><div class="btn t" id="b2">Позже</div>'}</div></div>`);
+  setScreen(el);
+  const $=s=>el.querySelector(s);
+  const ndEls=[...el.querySelectorAll('.nd')];
+  later(()=>{$('#hh').classList.add('show');$('#hs').classList.add('show')},150);
+  const step=430;let t=800;let idx=0;
+  ndEls.forEach((nd,i)=>{
+    const ok=i<learned;
+    if(i<startFrom){ // already learned before the repeat: instantly green, no sound
+      nd.classList.add('ok');nd.querySelector('i').innerHTML=mark(WORDS[i][0]);nd.querySelector('i').style.animation='none';nd.querySelector('i').style.setProperty('--x','0');
+      const st=document.createElement('style');return;
+    }
+    later(()=>{
+      if(ok){nd.classList.add('ok');nd.querySelector('i').innerHTML=mark(WORDS[i][0]);ding(idx);idx++;
+        $('#fb').style.width=`calc((100% - 36px) * ${i/5})`}
+      else{nd.classList.add('no');tock()}
+    },t);
+    t+=step;
+  });
+  if(S.fromRepeat){later(()=>{$('#fb').style.width='calc(100% - 36px)'},50)}
+  const end=t+150;
+  later(()=>{const l=$('#ln');l.classList.add('show');countTo($('#v1'),stats.pts,900,'+');countTo($('#v2'),stats.acc,900,'','%');if(pass)chord()},end);
+  later(()=>{$('#dock').classList.add('show')},end+700);
+  const b1=$('#b1'),b2=$('#b2'),x=$('#x');
+  b1.onclick=()=>{ac();click();pass?nextScreen():repeatScreen()};
+  if(b2)b2.onclick=()=>{ac();click();laterScreen()};
+  x.onclick=()=>{ac();click();laterScreen()};
+}
+function repeatScreen(){
+  clear();let i=0;
+  const pair=[WORDS[4],WORDS[5]];
+  const el=h(`<div style="display:flex;flex-direction:column;height:100%"><div class="top"><span class="x" id="x">✕</span><div style="flex:1;margin-left:8px"><div class="bar2"><i id="pb"></i></div></div></div><div class="title2">Повторяем слова</div><div class="wcard" id="wc"><b id="w1"></b><small id="w2"></small></div><div style="flex:1"></div></div>`);
+  setScreen(el);
+  const show=(k)=>{el.querySelector('#w1').textContent=pair[k][0];el.querySelector('#w2').textContent=pair[k][1];el.querySelector('#pb').style.width=((k+1)*50-20)+'%'};
+  show(0);later(()=>{el.querySelector('#pb').style.width='30%'},50);
+  later(()=>{ding(4);show(1);el.querySelector('#pb').style.width='80%'},1500);
+  later(()=>{ding(5);el.querySelector('#pb').style.width='100%'},3000);
+  later(()=>{S.mode='pass';S.fromRepeat=true;results()},3700);
+  el.querySelector('#x').onclick=()=>{clear();laterScreen()};
+}
+function nextScreen(){
+  clear();
+  const el=h(`<div style="display:flex;flex-direction:column;height:100%"><div class="top"><span class="x" id="x">✕</span></div><div class="mid"><div class="bigdot">4</div><div class="title2" style="margin-top:26px">Урок 4 открыт</div><div class="hs show" style="margin-top:8px">Продолжим со следующими словами</div></div><div class="dock show"><div class="btn p" id="b1">К урокам</div></div></div>`);
+  setScreen(el);ding(2);later(()=>ding(4),160);
+  el.querySelector('#b1').onclick=()=>{click();laterScreen(true)};el.querySelector('#x').onclick=()=>laterScreen(true);
+}
+function laterScreen(done){
+  clear();
+  const banner=(!done&&S.mode==='fail')?`<div class="lc" style="box-shadow:inset 0 0 0 1px rgba(245,158,11,.5);background:rgba(245,158,11,.1)"><span class="n o">2</span><div><b>Осталось повторить 2 слова</b><small>garden, silver</small></div></div>`:'';
+  const el=h(`<div style="display:flex;flex-direction:column;height:100%"><div class="top"></div><div style="font-size:28px;font-weight:800;letter-spacing:-.7px">Уроки</div><div class="lst">${banner}${done?'<div class="lc"><span class="n i">4</span><div><b>Урок 4</b><small>Доступен для создания</small></div></div>':''}<div class="lc"><span class="n ${done||S.mode==='pass'?'g':'o'}">3</span><div><b>Урок 3</b><small>${done||S.mode==='pass'?'Пройден':'Закреплено 4 из 6'}</small></div></div><div class="lc"><span class="n g">2</span><div><b>Урок 2</b><small>Пройден</small></div></div><div class="lc"><span class="n g">1</span><div><b>Урок 1</b><small>Пройден</small></div></div></div><div style="flex:1"></div><div class="dock show"><div class="btn t" id="b1" style="font-size:13px">Показать итоги ещё раз</div></div></div>`);
+  setScreen(el);el.querySelector('#b1').onclick=()=>{ac();click();S.fromRepeat=false;S.mode=document.querySelector('#gMode .on').dataset.v;results()};
+}
+/* controls */
+function bind(id,fn){document.querySelectorAll('#'+id+' button').forEach(b=>b.onclick=()=>{document.querySelectorAll('#'+id+' button').forEach(x=>x.classList.remove('on'));b.classList.add('on');fn(b)})}
+bind('gMode',b=>{ac();S.mode=b.dataset.v;S.fromRepeat=false;results()});
+bind('gMark',b=>{S.marker=b.dataset.v;S.fromRepeat=false;results()});
+bind('gSnd',b=>{S.sound=b.dataset.v==='1';ac()});
+const r=document.documentElement;
+function setTheme(t){r.dataset.theme=t;document.querySelectorAll('#th button').forEach(b=>b.classList.toggle('on',b.dataset.t===t))}
+document.querySelectorAll('#th button').forEach(b=>b.onclick=()=>setTheme(b.dataset.t));
+setTheme(matchMedia('(prefers-color-scheme: light)').matches?'light':'dark');
+document.getElementById('replay').onclick=()=>{ac();S.fromRepeat=false;S.mode=document.querySelector('#gMode .on').dataset.v;results()};
+// first screen: a start button, so that the sound is allowed by the browser
+const start=h(`<div style="display:flex;flex-direction:column;height:100%;justify-content:center;align-items:center;gap:18px;text-align:center"><div style="font-size:15px;color:var(--mut);max-width:22ch;line-height:1.4">Нажмите, чтобы пройти урок и увидеть итоги со звуком</div><div class="btn p" id="go" style="padding:0 28px;height:54px">Завершить урок</div></div>`);
+setScreen(start);start.querySelector('#go').onclick=()=>{ac();click();S.fromRepeat=false;results()};
+})();
+</script>
+</body></html>

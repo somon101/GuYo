@@ -1,0 +1,19 @@
+{
+  "title": "Окно получения награды без подарка",
+  "about": "Перенесено из артефакта в чате. Кнопки и переключатели работают как в артефакте.",
+  "status": "run",
+  "devices": [
+    "pc",
+    "tablet",
+    "phone"
+  ],
+  "date": "2026-11-13",
+  "chat": "https://claude.ai/artifact/HWypz3tC6iEYwerxzp6Aa2",
+  "note": "",
+  "versions": [
+    {
+      "name": "Перенесено из артефакта",
+      "file": "index.html"
+    }
+  ]
+}

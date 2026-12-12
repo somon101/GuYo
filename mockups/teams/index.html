@@ -1,0 +1,200 @@
+<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
+<title>Макет команд GuYo</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" media="print" onload="this.media='all'">
+<style>
+/* Layout: a gallery of phone frames in GuYo's own palette, two sections (message after leaving a team, finding a team), then a short note on scale. */
+:root{
+  --bg:#F2F3FA; --page:#FFFFFF; --surface:#FFFFFF; --line:#E3E6F3; --ink:#101B63; --mut:#6C7AAE;
+  --primary:#5862DD; --primary-soft:#EEF0FF; --green:#62C94A; --on-green:#123D0A; --green-soft:#E6F6E0; --green-text:#2F7D1F;
+  --warn:#C77E0A; --warn-soft:#FFF3DC; --danger:#E0454B; --phone:#F8F8FD; --shadow:0 18px 40px rgba(16,27,99,.14);
+  --font:'Inter',system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;
+}
+@media (prefers-color-scheme: dark){ :root:not([data-theme="light"]){
+  --bg:#0B0D15; --page:#11131C; --surface:#1C1F2E; --line:#2A2E45; --ink:#E9EBFA; --mut:#9AA3CC;
+  --primary:#7C84F0; --primary-soft:#262A46; --green:#7BDA5E; --on-green:#10300A; --green-soft:#17301A; --green-text:#8EE878;
+  --warn:#FFB74D; --warn-soft:#3E2E14; --danger:#FF6B70; --phone:#11131C; --shadow:0 18px 40px rgba(0,0,0,.5); color-scheme:dark; } }
+:root[data-theme="dark"]{
+  --bg:#0B0D15; --page:#11131C; --surface:#1C1F2E; --line:#2A2E45; --ink:#E9EBFA; --mut:#9AA3CC;
+  --primary:#7C84F0; --primary-soft:#262A46; --green:#7BDA5E; --on-green:#10300A; --green-soft:#17301A; --green-text:#8EE878;
+  --warn:#FFB74D; --warn-soft:#3E2E14; --danger:#FF6B70; --phone:#11131C; --shadow:0 18px 40px rgba(0,0,0,.5); color-scheme:dark; }
+*{box-sizing:border-box;margin:0}
+body{background:var(--bg);color:var(--ink);font-family:var(--font);font-size:15px;line-height:1.5;
+  padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));padding-block:28px 60px}
+.wrap{max-width:1180px;margin:0 auto}
+h1{font-size:clamp(26px,4vw,38px);font-weight:800;letter-spacing:-.02em;text-wrap:balance}
+h2{font-size:clamp(20px,3vw,26px);font-weight:800;letter-spacing:-.01em;margin:44px 0 6px;text-wrap:balance}
+.lead{color:var(--mut);max-width:70ch;margin-top:8px}
+.row{display:grid;grid-template-columns:repeat(auto-fit,minmax(290px,1fr));gap:30px 22px;margin-top:22px;justify-items:center}
+.cell{display:flex;flex-direction:column;align-items:center;gap:12px;min-width:0;max-width:330px;width:100%}
+.cap{font-weight:700;font-size:14px;text-align:center;text-wrap:balance}
+.cap small{display:block;font-weight:500;color:var(--mut);margin-top:2px}
+.tag{display:inline-block;font-size:11px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;padding:2px 8px;border-radius:99px;background:var(--green-soft);color:var(--green-text);margin-bottom:4px}
+.phone{width:100%;max-width:300px;height:600px;background:var(--phone);border:7px solid var(--ink);border-radius:34px;overflow:hidden;position:relative;display:flex;flex-direction:column;box-shadow:var(--shadow)}
+.status{display:flex;justify-content:space-between;padding:8px 18px 2px;font-size:11px;font-weight:700;color:var(--mut)}
+.bar{display:flex;align-items:center;gap:8px;padding:8px 14px;font-weight:800;font-size:17px}
+.bar .back{color:var(--primary);font-size:22px;line-height:1}
+.pad{padding:0 14px}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:18px;padding:14px}
+.btn{display:flex;align-items:center;justify-content:center;border-radius:15px;padding:12px;font-weight:800;font-size:14px;background:var(--green);color:var(--on-green)}
+.btn.ghost{background:transparent;border:1.5px solid var(--line);color:var(--mut)}
+.muted{color:var(--mut);font-size:12.5px}
+.ava{width:46px;height:46px;border-radius:50%;background:var(--primary-soft);color:var(--primary);display:flex;align-items:center;justify-content:center;font-weight:800;flex:none}
+.stat{display:flex;gap:8px;padding:10px 14px}
+.stat div{flex:1;background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:9px 10px;font-size:11px;color:var(--mut)}
+.stat b{display:block;font-size:16px;color:var(--ink)}
+.dim{opacity:.45;filter:saturate(.6)}
+.scrim{position:absolute;inset:0;background:rgba(5,7,14,.55)}
+.banner{position:absolute;left:10px;right:10px;top:34px;background:var(--surface);border:1px solid var(--line);border-radius:18px;padding:11px 12px;display:flex;gap:10px;align-items:center;box-shadow:var(--shadow)}
+.banner b{display:block;font-size:13px}
+.banner .undo{margin-left:auto;font-weight:800;font-size:12.5px;color:var(--primary);padding:6px 4px}
+.ico{width:34px;height:34px;border-radius:11px;background:var(--green-soft);color:var(--green-text);display:flex;align-items:center;justify-content:center;font-weight:800;flex:none}
+.sheet{position:absolute;left:0;right:0;bottom:0;background:var(--surface);border-radius:26px 26px 0 0;padding:14px 18px 22px;border-top:1px solid var(--line);display:flex;flex-direction:column;gap:10px}
+.grab{width:42px;height:4px;border-radius:9px;background:var(--line);margin:0 auto 4px}
+.sheet h3{font-size:18px;font-weight:800;text-wrap:balance}
+.dlg{position:absolute;left:16px;right:16px;top:50%;transform:translateY(-50%);background:var(--surface);border:1px solid var(--line);border-radius:26px;padding:22px 18px 18px;display:flex;flex-direction:column;gap:10px;text-align:center;align-items:stretch}
+.dlg .big{width:60px;height:60px;border-radius:20px;background:var(--primary-soft);color:var(--primary);margin:0 auto;display:flex;align-items:center;justify-content:center;font-size:28px;font-weight:800}
+.dlg h3{font-size:18px;font-weight:800;text-wrap:balance}
+.note{background:var(--green-soft);color:var(--green-text);border-radius:12px;padding:8px 10px;font-size:12.5px;font-weight:700;display:flex;justify-content:space-between;gap:8px;align-items:center}
+.note u{text-decoration:none;color:var(--primary);font-weight:800}
+.search{display:flex;align-items:center;gap:8px;background:var(--surface);border:1.5px solid var(--line);border-radius:14px;padding:10px 12px;color:var(--mut);font-size:14px}
+.search.on{border-color:var(--primary);color:var(--ink)}
+.chips{display:flex;gap:6px;flex-wrap:wrap;padding:8px 14px}
+.chip{padding:5px 11px;border-radius:99px;font-size:12px;font-weight:700;background:var(--primary-soft);color:var(--primary)}
+.chip.on{background:var(--primary);color:var(--bg)}
+.team{display:flex;align-items:center;gap:10px;padding:10px 0;border-bottom:1px solid var(--line)}
+.team:last-child{border-bottom:0}
+.team b{display:block;font-size:14px}
+.team .go{margin-left:auto;color:var(--mut);font-size:18px}
+.pill{font-size:10.5px;font-weight:800;padding:2px 7px;border-radius:99px;background:var(--green-soft);color:var(--green-text)}
+.pill.req{background:var(--warn-soft);color:var(--warn)}
+.lbl{font-size:12px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;color:var(--mut);padding:10px 14px 4px}
+.skel{height:44px;border-radius:12px;background:var(--surface);border:1px solid var(--line);margin:0 14px 8px}
+mark{background:transparent;color:var(--primary);font-weight:800}
+.notes{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:14px;margin-top:20px}
+.notes .card h3{font-size:15px;margin-bottom:6px}
+.notes .card p{color:var(--mut);font-size:13.5px}
+.rec{background:var(--page);border:1px solid var(--line);border-radius:18px;padding:16px 18px;margin-top:18px}
+.rec b{color:var(--green-text)}
+</style>
+<div class="wrap">
+<h1>Команды: сообщения и поиск</h1>
+<p class="lead">Два вопроса по командам, у каждого по несколько вариантов. Выбери, какой нравится, и я сделаю его в демо-версии. Внешний вид взят из самого приложения: тот же зелёный у кнопок, те же карточки.</p>
+
+<h2>1. Что видит человек, когда команды больше нет</h2>
+<p class="lead">Сейчас внизу мелькает маленькая серая строка поверх панели навигации. Ниже три варианта получше. Они не обязательно заменяют друг друга: для разных случаев можно взять разные.</p>
+<div class="row">
+  <div class="cell">
+    <div class="phone">
+      <div class="status"><span>12:39</span><span>●●● 58%</span></div>
+      <div class="bar">Профиль</div>
+      <div class="pad"><div class="card" style="display:flex;gap:12px;align-items:center"><div class="ava">D</div><div><b style="font-size:17px">Demo</b><div class="muted">ID: 123456789</div></div></div></div>
+      <div class="stat"><div><b>13</b>Серия</div><div><b>42</b>Уроки</div><div><b>318</b>Слова</div></div>
+      <div class="pad"><div class="card"><b>Вы пока не в команде</b><div class="muted" style="margin:2px 0 10px">Вместе проще держать серию и брать награды</div><div class="btn">Найти команду</div></div></div>
+      <div class="banner"><div class="ico">✓</div><div><b>Вы вышли из команды</b><span class="muted">«Словарный взвод»</span></div><span class="undo">Вернуться</span></div>
+    </div>
+    <div class="cap"><span class="tag">Вариант А</span><br>Плашка сверху<small>Появляется на 4 секунды, на ней кнопка «Вернуться». Экран уже показывает новое состояние.</small></div>
+  </div>
+
+  <div class="cell">
+    <div class="phone">
+      <div class="status"><span>12:39</span><span>●●● 58%</span></div>
+      <div class="bar dim">Профиль</div>
+      <div class="pad dim"><div class="card" style="display:flex;gap:12px;align-items:center"><div class="ava">D</div><div><b style="font-size:17px">Demo</b></div></div></div>
+      <div class="stat dim"><div><b>13</b>Серия</div><div><b>42</b>Уроки</div><div><b>318</b>Слова</div></div>
+      <div class="scrim"></div>
+      <div class="dlg">
+        <div class="big">∅</div>
+        <h3>Команды «Словарный взвод» больше нет</h3>
+        <div class="muted">Создатель закрыл её. Ваши очки и серия остались с вами, можно найти новую команду.</div>
+        <div class="btn">Найти команду</div>
+        <div class="btn ghost">Создать свою</div>
+      </div>
+    </div>
+    <div class="cap"><span class="tag">Вариант Б</span><br>Карточка по центру<small>Для случая, когда команду закрыл создатель или человека исключили: это важно, поэтому сообщение нужно прочитать и закрыть.</small></div>
+  </div>
+
+  <div class="cell">
+    <div class="phone">
+      <div class="status"><span>12:39</span><span>●●● 58%</span></div>
+      <div class="bar">Профиль</div>
+      <div class="pad"><div class="card" style="display:flex;gap:12px;align-items:center"><div class="ava">D</div><div><b style="font-size:17px">Demo</b><div class="muted">ID: 123456789</div></div></div></div>
+      <div class="stat"><div><b>13</b>Серия</div><div><b>42</b>Уроки</div><div><b>318</b>Слова</div></div>
+      <div class="pad"><div class="card" style="display:flex;flex-direction:column;gap:10px">
+        <div class="note"><span>Вы вышли из команды «Словарный взвод»</span><u>Вернуться</u></div>
+        <div><b>Вы пока не в команде</b><div class="muted">Вместе проще держать серию и брать награды</div></div>
+        <div class="btn">Найти команду</div><div class="btn ghost">Создать команду</div></div></div>
+    </div>
+    <div class="cap"><span class="tag">Вариант В</span><br>Внутри самой карточки<small>Зелёная строка над карточкой команды сама исчезает через 6 секунд. Ничего не перекрывает экран и панель навигации.</small></div>
+  </div>
+</div>
+<div class="rec"><b>Что я бы взял.</b> Когда человек вышел сам: вариант В (спокойно, на месте, с «Вернуться»). Когда команду закрыл создатель или человека убрали: вариант Б, потому что это не его действие и он должен понять, что случилось. Вариант А подходит для уведомлений, пришедших, когда человек был в другом разделе.</div>
+
+<h2>2. «Найти команду», когда команд очень много</h2>
+<p class="lead">Показывать все команды сразу нельзя: при миллионах команд список не загрузится, и в нём ничего не найти. Предлагаю экран, который сначала показывает короткую подборку, а остальное достаёт поиском и фильтрами. Сервер отдаёт команды порциями по 20.</p>
+<div class="row">
+  <div class="cell">
+    <div class="phone">
+      <div class="status"><span>12:39</span><span>●●● 58%</span></div>
+      <div class="bar"><span class="back">‹</span>Найти команду</div>
+      <div class="pad"><div class="search">Название или номер команды</div></div>
+      <div class="chips"><span class="chip on">Для вас</span><span class="chip">Открытые</span><span class="chip">Есть места</span><span class="chip">По заявке</span></div>
+      <div class="lbl">Подходят вам</div>
+      <div class="pad"><div class="card" style="padding:4px 14px">
+        <div class="team"><div class="ava">С</div><div><b>Словарный взвод</b><span class="muted">8 из 10 · ваш уровень</span></div><span class="pill">открыта</span></div>
+        <div class="team"><div class="ava">Н</div><div><b>Ночные совы</b><span class="muted">9 из 10 · активны вечером</span></div><span class="pill req">заявка</span></div>
+        <div class="team"><div class="ava">У</div><div><b>Утренний урок</b><span class="muted">7 из 10 · ваш язык</span></div><span class="pill">открыта</span></div>
+        <div class="team"><div class="ava">Б</div><div><b>Без выходных</b><span class="muted">6 из 10 · серия 30+</span></div><span class="pill">открыта</span></div>
+      </div></div>
+      <div class="pad" style="margin-top:10px"><div class="btn ghost">Показать ещё</div></div>
+      <div class="pad" style="margin-top:8px"><div class="card" style="display:flex;justify-content:space-between;align-items:center;padding:10px 14px"><b style="font-size:13.5px">Есть код приглашения?</b><span class="muted" style="color:var(--primary);font-weight:800">Ввести</span></div></div>
+    </div>
+    <div class="cap"><span class="tag">Экран 1</span><br>Подборка вместо списка<small>10 команд на выбор по месту, уровню, языку и активности. «Показать ещё» подгружает ещё 20.</small></div>
+  </div>
+
+  <div class="cell">
+    <div class="phone">
+      <div class="status"><span>12:39</span><span>●●● 58%</span></div>
+      <div class="bar"><span class="back">‹</span>Найти команду</div>
+      <div class="pad"><div class="search on">сов<span style="color:var(--primary)">|</span></div></div>
+      <div class="chips"><span class="chip">Для вас</span><span class="chip on">Открытые</span><span class="chip">Есть места</span></div>
+      <div class="lbl">Найдено 128</div>
+      <div class="pad"><div class="card" style="padding:4px 14px">
+        <div class="team"><div class="ava">Н</div><div><b>Ночные <mark>сов</mark>ы</b><span class="muted">9 из 10</span></div><span class="pill">открыта</span></div>
+        <div class="team"><div class="ava">С</div><div><b><mark>Сов</mark>а и жаворонок</b><span class="muted">5 из 10</span></div><span class="pill">открыта</span></div>
+        <div class="team"><div class="ava">П</div><div><b>Полярные <mark>сов</mark>ы</b><span class="muted">3 из 10</span></div><span class="pill">открыта</span></div>
+      </div></div>
+      <div class="skel" style="margin-top:10px"></div><div class="skel"></div>
+      <div class="muted" style="text-align:center">Подгружаем ещё…</div>
+    </div>
+    <div class="cap"><span class="tag">Экран 2</span><br>Поиск<small>Ищет по началу слова. Результат приходит порциями при прокрутке: сначала 20, потом следующие 20.</small></div>
+  </div>
+
+  <div class="cell">
+    <div class="phone">
+      <div class="status"><span>12:39</span><span>●●● 58%</span></div>
+      <div class="bar"><span class="back">‹</span>Найти команду</div>
+      <div class="pad"><div class="search on">Космонавты<span style="color:var(--primary)">|</span></div></div>
+      <div class="chips"><span class="chip on">Все</span></div>
+      <div class="pad" style="margin-top:46px;display:flex;flex-direction:column;gap:10px;text-align:center">
+        <div class="ava" style="width:64px;height:64px;margin:0 auto;border-radius:22px;font-size:26px">∅</div>
+        <b style="font-size:17px">Такой команды нет</b>
+        <div class="muted">Проверьте название или создайте команду с таким именем сами.</div>
+        <div class="btn" style="margin-top:6px">Создать «Космонавты»</div>
+        <div class="btn ghost">Смотреть подборку</div>
+      </div>
+    </div>
+    <div class="cap"><span class="tag">Экран 3</span><br>Ничего не нашлось<small>Не тупик: сразу предлагает создать команду с этим названием или вернуться к подборке.</small></div>
+  </div>
+</div>
+
+<div class="notes">
+  <div class="card"><h3>Список не отдаётся целиком</h3><p>Приложение просит у сервера не больше 20 команд за раз и просит следующие, когда человек доходит до конца. Даже при 10 миллионах команд экран открывается так же быстро.</p></div>
+  <div class="card"><h3>Поиск быстрый</h3><p>По названию ищется по началу слова с индексом в базе, по номеру команды точно. Запрос уходит, когда человек перестал печатать на долю секунды, а не на каждую букву.</p></div>
+  <div class="card"><h3>Подборка «Для вас»</h3><p>Короткий список из 10: есть места, подходящий уровень и язык, свежая активность. Закрытые команды без мест в подборку не попадают.</p></div>
+  <div class="card"><h3>Вход по коду</h3><p>Команда делится ссылкой или кодом, человек вводит его и попадает сразу, не листая никакие списки. Подходит и для закрытых команд.</p></div>
+</div>
+<div class="rec"><b>Что нужно решить тебе.</b> Хватает ли экранов 1 и 2 (подборка и поиск) или нужны ещё сортировка и фильтр по языку; нужен ли вход по коду приглашения в первой версии; и какой из вариантов сообщения (А, Б или В) брать для выхода и для закрытой команды.</div>
+</div>
+
+</body></html>

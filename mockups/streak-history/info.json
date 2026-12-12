@@ -1,0 +1,19 @@
+{
+  "title": "Серия и история",
+  "about": "Перенесено из артефакта в чате. Кнопки и переключатели работают как в артефакте.",
+  "status": "run",
+  "devices": [
+    "pc",
+    "tablet",
+    "phone"
+  ],
+  "date": "2026-11-13",
+  "chat": "https://claude.ai/artifact/DSyXeRexyzPVZteCow4S5h",
+  "note": "",
+  "versions": [
+    {
+      "name": "Перенесено из артефакта",
+      "file": "index.html"
+    }
+  ]
+}

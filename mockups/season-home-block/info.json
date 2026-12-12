@@ -1,0 +1,19 @@
+{
+  "title": "Блок сезона на главной",
+  "about": "Перенесено из артефакта в чате. Кнопки и переключатели работают как в артефакте.",
+  "status": "run",
+  "devices": [
+    "pc",
+    "tablet",
+    "phone"
+  ],
+  "date": "2026-11-14",
+  "chat": "https://claude.ai/artifact/TsxskKNYQk5djKpWP6zkqB",
+  "note": "",
+  "versions": [
+    {
+      "name": "Перенесено из артефакта",
+      "file": "index.html"
+    }
+  ]
+}

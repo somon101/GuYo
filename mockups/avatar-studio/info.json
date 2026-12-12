@@ -1,0 +1,19 @@
+{
+  "title": "Студия аватаров",
+  "about": "Перенесено из артефакта в чате. Кнопки и переключатели работают как в артефакте.",
+  "status": "run",
+  "devices": [
+    "pc",
+    "tablet",
+    "phone"
+  ],
+  "date": "2026-11-16",
+  "chat": "https://claude.ai/artifact/MB4h7pogv5udeUTFF8AHtU",
+  "note": "",
+  "versions": [
+    {
+      "name": "Перенесено из артефакта",
+      "file": "index.html"
+    }
+  ]
+}

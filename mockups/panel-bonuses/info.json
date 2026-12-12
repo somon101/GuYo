@@ -1,0 +1,19 @@
+{
+  "title": "Бонусы в панели",
+  "about": "Перенесено из артефакта в чате. Кнопки и переключатели работают как в артефакте.",
+  "status": "run",
+  "devices": [
+    "pc",
+    "tablet",
+    "phone"
+  ],
+  "date": "2026-11-15",
+  "chat": "https://claude.ai/artifact/Nd6iFhQ3QCiQ7kyHTdfg4J",
+  "note": "",
+  "versions": [
+    {
+      "name": "Перенесено из артефакта",
+      "file": "index.html"
+    }
+  ]
+}
